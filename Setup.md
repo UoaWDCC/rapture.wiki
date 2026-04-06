@@ -1,5 +1,5 @@
 # Installs
-
+If at any point of the installation you dont know what to do, ran into an error or are just uncomfortable with some of the installations contact Shazeel on Discord (touchpadgamer)
 ## Docker (START THIS FIRST, TAKES LONGEST)
 https://docs.docker.com/desktop/setup/install/windows-install/
 <img width="2397" height="968" alt="image" src="https://github.com/user-attachments/assets/ed1db54c-e65c-4bf1-bdcf-72022d464230" />
@@ -7,7 +7,9 @@ Install relevant Docker, for windows its usually Windows - x86_64
 
 open and let docker install run can take a little while (5 minutes ish).
 <img width="1052" height="731" alt="image" src="https://github.com/user-attachments/assets/d7fabcae-3136-4174-b212-b54a6ba6ef1e" />
-Close and restart windows
+Close, restart windows and then open docker.
+
+Docker will have a button in the middle of the screen asking to install Windows Linux Subsytem, Click that button and follow the instructions.
 
 ## Node.JS
 https://nodejs.org/en/download
@@ -25,3 +27,17 @@ Then another blue window will open let it run to completion
 <img width="1696" height="1240" alt="image" src="https://github.com/user-attachments/assets/07f5281e-3bc7-44cf-a9c7-a7fee5ad58e7" />
 
 Once that closes Node.js is installed.
+
+## Github Desktop
+If you are new to git i recommend downloading and installing github desktop. If you are confident with git already and have your own methods skip this install.
+
+https://desktop.github.com/download/
+Install github desktop. Then login using the github account you provided us with your applications
+<img width="2370" height="1247" alt="image" src="https://github.com/user-attachments/assets/eb734e57-6eac-4ad8-a3b9-75ab48996854" />
+
+
+
+
+# Repository
+
+
