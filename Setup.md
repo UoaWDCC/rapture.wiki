@@ -6,7 +6,7 @@ https://docs.docker.com/desktop/setup/install/windows-install/
 Install relevant Docker, for windows its usually Windows - x86_64
 
 open and let docker install run can take a little while (5 minutes ish).
-<img width="1052" height="731" alt="image" src="https://github.com/user-attachments/assets/d7fabcae-3136-4174-b212-b54a6ba6ef1e" />
+<img width="526" height="365.5" alt="image" src="https://github.com/user-attachments/assets/d7fabcae-3136-4174-b212-b54a6ba6ef1e" />
 Close, restart windows and then open docker.
 
 Docker will have a button in the middle of the screen asking to install Windows Linux Subsytem, Click that button and follow the instructions.
@@ -15,16 +15,16 @@ Docker will have a button in the middle of the screen asking to install Windows 
 https://nodejs.org/en/download
 
 Install Relevant Node.JS install, for windows do the Windows Installer MSI
-<img width="1782" height="961" alt="image" src="https://github.com/user-attachments/assets/1e4329cc-0617-4419-9161-5589ce2d64bb" />
+<img width="891" height="480.5" alt="image" src="https://github.com/user-attachments/assets/1e4329cc-0617-4419-9161-5589ce2d64bb" />
 
 Run Installer, accept terms and conditions then hit next till you hit this page. Then click the box and continue.
-<img width="768" height="605" alt="image" src="https://github.com/user-attachments/assets/32dc6695-c5d1-48aa-9f81-b9efa72958a4" />
+<img width="384" height="302.5" alt="image" src="https://github.com/user-attachments/assets/32dc6695-c5d1-48aa-9f81-b9efa72958a4" />
 
 After finishing installer another window will open hit any key twice to continue. 
-<img width="1745" height="947" alt="image" src="https://github.com/user-attachments/assets/eb1fd049-7489-4a8b-8d56-5f71fe145a54" />
+<img width="872.5" height="473.5" alt="image" src="https://github.com/user-attachments/assets/eb1fd049-7489-4a8b-8d56-5f71fe145a54" />
 
 Then another blue window will open let it run to completion
-<img width="1696" height="1240" alt="image" src="https://github.com/user-attachments/assets/07f5281e-3bc7-44cf-a9c7-a7fee5ad58e7" />
+<img width="848" height="620" alt="image" src="https://github.com/user-attachments/assets/07f5281e-3bc7-44cf-a9c7-a7fee5ad58e7" />
 
 Once that closes Node.js is installed.
 
@@ -33,7 +33,7 @@ If you are new to git i recommend downloading and installing github desktop. If 
 
 https://desktop.github.com/download/
 Install github desktop. Then login using the github account you provided us with your applications
-<img width="2370" height="1247" alt="image" src="https://github.com/user-attachments/assets/eb734e57-6eac-4ad8-a3b9-75ab48996854" />
+<img width="1185" height="623.5" alt="image" src="https://github.com/user-attachments/assets/eb734e57-6eac-4ad8-a3b9-75ab48996854" />
 
 
 
