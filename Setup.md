@@ -2,7 +2,7 @@
 If at any point of the installation you dont know what to do, ran into an error or are just uncomfortable with some of the installations contact Shazeel on Discord (touchpadgamer)
 ## Docker (START THIS FIRST, TAKES LONGEST)
 https://docs.docker.com/desktop/setup/install/windows-install/
-<img width="2397" height="968" alt="image" src="https://github.com/user-attachments/assets/ed1db54c-e65c-4bf1-bdcf-72022d464230" />
+<img width="1198" height="484" alt="image" src="https://github.com/user-attachments/assets/ed1db54c-e65c-4bf1-bdcf-72022d464230" />
 Install relevant Docker, for windows its usually Windows - x86_64
 
 open and let docker install run can take a little while (5 minutes ish).
