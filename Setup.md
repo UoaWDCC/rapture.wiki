@@ -28,6 +28,15 @@ Then another blue window will open let it run to completion
 
 Once that closes Node.js is installed.
 
+## Visual Studio Code
+https://code.visualstudio.com/
+Install  Visual Studio Code.
+<img width="1127.5" height="385" alt="image" src="https://github.com/user-attachments/assets/5a7d9b9a-3420-4815-9dda-eb50355e1294" />
+
+Then Install Prettier and Tailwind CSS extensions. To do this click extensions on the left side bar, type Prettier,TailwindCSS or ESLint into the search bar select it, then click install.
+<img width="606.5" height="381.5" alt="image" src="https://github.com/user-attachments/assets/25baf289-78b8-4c29-b02d-3abba3b06457" />
+
+
 ## Github Desktop
 If you are new to git i recommend downloading and installing github desktop. If you are confident with git already and have your own methods skip this install.
 
