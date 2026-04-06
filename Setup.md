@@ -49,4 +49,6 @@ Install github desktop. Then login using the github account you provided us with
 
 # Repository
 
+If using github
+
 
