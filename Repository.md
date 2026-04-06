@@ -1,6 +1,4 @@
 
-
-# Repository
 Accept Repository invite in your email if you have not already. If you have not received access let Shazeel know.
 
 If using github desktop, select File -> Clone Repository and select studio Rapture . **If you have one drive than do not put it on a folder attached to one drive - contact Shazeel for help if needed**
