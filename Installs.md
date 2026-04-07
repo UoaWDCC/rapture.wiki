@@ -37,6 +37,7 @@ Then Install Prettier and Tailwind CSS extensions. To do this click extensions o
 
 
 ## Github Desktop
+https://git-scm.com/install/windows - choose and run the installer for your device - windows will most probably be windows/x64
 If you are new to git i recommend downloading and installing github desktop. If you are confident with git already and have your own methods skip this install.
 
 https://desktop.github.com/download/
