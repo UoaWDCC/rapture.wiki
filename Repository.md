@@ -1,7 +1,9 @@
 
 Accept Repository invite in your email if you have not already. If you have not received access let Shazeel know.
 
-If using github desktop, select File -> Clone Repository and select studio Rapture . **If you have one drive than do not put it on a folder attached to one drive - contact Shazeel for help if needed**
+If using github desktop, select File -> Clone Repository and select studio Rapture . **If you have one drive then do not put it on a folder attached to one drive - contact Shazeel for help if needed**
+<img width="1200" height="700" alt="image" src="https://github.com/user-attachments/assets/eac8469d-3c52-4506-829a-00a854f71036" />
+
 <img width="1200" height="700" alt="image" src="https://github.com/user-attachments/assets/597ae420-5b7a-4ae1-b1e3-a2bf899a1ab0" />
 
 if using command line do `git clone https://github.com/UoaWDCC/rapture.git`.
