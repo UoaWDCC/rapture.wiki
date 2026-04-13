@@ -13,12 +13,13 @@ Then you can open this folder in visual studio code.
 Once open in vscode, open the terminal to do this select Terminal -> New Terminal in the top left, a new terminal should open up on the bottom of the window.
 <img width="1188" height="774" alt="image" src="https://github.com/user-attachments/assets/d7ae8341-e584-4866-b5d2-3b1701def013" />
 
-Then type in `npm install pnpm` let that run and then type in `pnpm install`.
+Then type in `npm install pnpm --legacy-peer-deps` let that run and then type in `pnpm install`.
 
 if you get an error like this : 
 <img width="1209" height="147" alt="image" src="https://github.com/user-attachments/assets/55c4a8e6-fa42-4c1b-9460-a54be9823fd2" />
 
-then in terminal run the command `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
+then in the terminal run the command `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`. after that redo the earlier commands.
+
 Now the repository is setup
 
 # Run the Repo
