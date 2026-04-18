@@ -25,7 +25,7 @@ Now the repository is setup
 # Run the Repo
 Make sure Docker is running before continuing.
 
-In the terminal type in `pnpm run dev`. For those who now what they are doing this runs the NextJs server and the docker compose file for local stripe and and database launching.
+In the terminal type in `pnpm run dev`. For those who know what they are doing this runs the NextJs server and the docker compose file for local stripe and and database launching.
 
 After this command happens ctrl+click or copy and paste the local host url into your browser. http://localhost:3000
 
