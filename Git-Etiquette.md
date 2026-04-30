@@ -12,6 +12,8 @@ When Creating a branch it should be named as one of the three options:
 - fix/fix-desc-issueNumber
 - chore/chore-name-issueNumber. 
 
+DO NOT use uppercase letters when branching; this could cause issues later on for us!
+
 This is to make sure branches are easily identifiable to the corresponding ticket. Usually, you would use feat/ as you would typically be adding new features to the codebase. 
 
 <img width="2370" height="557" alt="image" src="https://github.com/user-attachments/assets/9b5501bc-0727-4f62-b17c-04f8b628ba67" />
