@@ -8,11 +8,11 @@ Before working on a ticket, first create a branch. You can do this in either Git
 Remember to always branch off from main, and not any other branch you've worked on.
 
 When Creating a branch it should be named as one of the three options:
-- feat/feature-name-issueNumber
+- feature/feature-name-issueNumber
 - fix/fix-desc-issueNumber
 - chore/chore-name-issueNumber. 
 
-DO NOT use uppercase letters when branching; this could cause issues later on for us!
+DO NOT use uppercase letters when branching, and please use the full 'feature' rather than just 'feat'; this could cause issues later on for us!
 
 This is to make sure branches are easily identifiable to the corresponding ticket. Usually, you would use feat/ as you would typically be adding new features to the codebase. 
 
